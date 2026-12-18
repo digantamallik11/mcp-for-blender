@@ -190,6 +190,21 @@ The addon starts its server when Blender opens. To check, press `N` in the 3D vi
 
 ---
 
+## Photo to 3D Model (Related Projects)
+
+Open-source projects that rebuild a 3D model from photos. Each one exports a mesh (`.obj`, `.glb` or `.ply`) that you can import into Blender and then work on with MCP for Blender.
+
+| Project | Input | What it does |
+|---|---|---|
+| [Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | One photo | Tencent's image-to-3D model: generates a textured 3D mesh from a single image. Also usable from this addon's `generate_3d` tool. |
+| [TripoSR](https://github.com/VAST-AI-Research/TripoSR) | One photo | Fast single-image 3D reconstruction from VAST and Stability AI. |
+| [Meshroom](https://github.com/alicevision/Meshroom) | Many photos of one object | Free photogrammetry app: turns a set of photos taken around an object into a detailed, real-scale 3D model. |
+| [COLMAP](https://github.com/colmap/colmap) | Many photos or a video | Structure-from-Motion and Multi-View Stereo: the standard tool for reconstructing scenes and camera positions from photos. |
+
+**Which one to use:** if you have one picture, use Hunyuan3D-2 or TripoSR. If you can take 30 or more photos around the object, Meshroom or COLMAP give a more accurate model.
+
+---
+
 ## Features
 
 | | |
